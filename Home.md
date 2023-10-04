@@ -3,7 +3,7 @@
 ### The method
 In the following links you find the illustration of each phase, together with a summarised description of the steps of each phase.
 
-#### [Phase 1](www.google.com)
+#### [Phase 1](Phase1)
  - Phase 2
  - Phase 3
  - Phase 4
