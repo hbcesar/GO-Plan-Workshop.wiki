@@ -3,7 +3,7 @@
 ### The method
 In the following links you find the illustration of each phase, together with a summarised description of the steps of each phase.
 
-#### [Phase 1](Phase1)
+ - [Phase 1](Phase1)
  - Phase 2
  - Phase 3
  - Phase 4
@@ -13,12 +13,21 @@ In the following links you find the illustration of each phase, together with a 
 ### Document Template
 You can download the template in different formats. The Google Docs version is optimal for groups that wan to work on the document collaboratively.
 
- - Microsoft Word (DOCX) version
- - Opendocument Format (ODT) version
+ - [Microsoft Word (DOCX) version](https://surfdrive.surf.nl/files/index.php/s/5VmLSngHNHmO7BU/download)
+ - [Opendocument Format (ODT) version](https://surfdrive.surf.nl/files/index.php/s/Cg1iLBBSupa25lP/download)
  - Google Drive version
+
+### Ontologies and Data Repositories
+ - NCIT - [Dog Breed](edu.nl/pnd6k)
+ - [Petfinder.com](edu.nl/g9jnh)
+
 
 ### Datasets
 The datasets provided here are an excerpt of the original ones download from [Kagle](kagle.com)
 
- - Dog Breeds (original: link)
- - Dog Adoption in the US (original: link)
+ - [Dog Breeds](https://surfdrive.surf.nl/files/index.php/s/rS56gMFA4jb5gwM/download) (original: [link](https://www.kaggle.com/datasets/marshuu/dog-breeds))
+ - [Dog Adoption in the US](https://surfdrive.surf.nl/files/index.php/s/TCvaehE2AD0Wb9t/download) (original: [link](https://www.kaggle.com/datasets/whenamancodes/dog-adoption))
+
+
+ ### Questionnaire
+ The questionnaire for sharing feedback should be responded as soon as possible after the hands on. You find an online version of the questionnaire here. No personal data is collected.
