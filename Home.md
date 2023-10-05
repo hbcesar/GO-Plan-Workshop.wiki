@@ -5,7 +5,7 @@ In the following links you find the illustration of each phase, together with a 
 
  - [Phase 1](Phase-1)
  - [Phases 2 and 3](Phases-2-and-3)
- - [Phase 4](Phase4)
+ - [Phase 4](Phase-4)
  - Phase 5
  - Phase 6
 
