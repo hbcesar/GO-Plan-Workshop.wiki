@@ -18,8 +18,8 @@ You can download the template in different formats. The Google Docs version is o
  - Google Drive version
 
 ### Ontologies and Data Repositories
- - NCIT - [Dog Breed](edu.nl/pnd6k)
- - [Petfinder.com](edu.nl/g9jnh)
+ - NCIT - [Dog Breed](https://edu.nl/pnd6k)
+ - [Petfinder.com](https://edu.nl/g9jnh)
 
 
 ### Datasets
