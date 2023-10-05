@@ -1,4 +1,4 @@
-<img alt="GO-Plan Phase 1 - FAIRification Preparation" src="https://surfdrive.surf.nl/files/index.php/s/sPFDsGCFYXShp38/download" max-width="90%">
+<img alt="GO-Plan Phases 2 and 3" src="https://surfdrive.surf.nl/files/index.php/s/sPFDsGCFYXShp38/download" max-width="90%">
 
 ## GO-Plan: Phase 2 - Assessment of current FAIR supporting infrastructure and target resources
 
