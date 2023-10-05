@@ -1,6 +1,6 @@
 # GO-Plan: Phase 1 - FAIRification Preparation
 
-![GO-Plan Phase 1 - FAIRification Preparation](https://surfdrive.surf.nl/files/index.php/s/AljdkTXag4BURXH/download)
+![GO-Plan Phase 1 - FAIRification Preparation](https://surfdrive.surf.nl/files/index.php/s/AljdkTXag4BURXH/download =550x)
 
 This phase entails examining the main project, FAIRification project idealisation documents (e.g., grant proposals, kick-off slides, meeting minutes) and/or holding meetings with related stakeholders (e.g., managers, IT personnel) to identify artefacts that will support subsequent phases.
 
