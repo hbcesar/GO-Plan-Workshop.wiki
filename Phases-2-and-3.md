@@ -1,6 +1,6 @@
 <img alt="GO-Plan Phase 1 - FAIRification Preparation" src="https://surfdrive.surf.nl/files/index.php/s/sPFDsGCFYXShp38/download">
 
-# GO-Plan: Phase 2 - Assessment of current FAIR supporting infrastructure and target resources
+## GO-Plan: Phase 2 - Assessment of current FAIR supporting infrastructure and target resources
 
 In this phase you will assess the resources to be made FAIR and the organisation’s currently available FAIR supporting infrastructure.
 
@@ -17,7 +17,7 @@ For example, to make data FAIR, the infrastructure may include storage servers f
 **Step 2e**: finally, there is a need to assess the need of having retrospective FAIRification, where existing data is made FAIR, or *de novo* FAIRification, where data is made FAIR upon collection.
 
 
-# GO-Plan: Phase 3 - Preparation of project collaborators
+## GO-Plan: Phase 3 - Preparation of project collaborators
 
 The third phase of the method focuses on identifying and preparing the people who will be involved in the FAIRification project. For this, the list of the initial project collaborators is used. The main aim of this task is to bridge the knowledge gap between domain and FAIR experts to prepare them for subsequent phases.
 
