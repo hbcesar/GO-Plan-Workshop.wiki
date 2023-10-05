@@ -7,6 +7,7 @@ In the following links you find the illustration of each phase, together with a 
  - [Phases 2 and 3](Phase-2-and-3)
  - [Phase 4](Phase-4)
  - [Phases 5 and 6](Phase-5-and-6)
+ - [List of artefacts and their respective phases](List)
 
  The text on the pages above has been extracted from a complete description of the method (including examples), which is available as a preprint: César Bernabé, Tiago Prince Sales, Erik Schultes et al. A goal-oriented method for FAIRification planning, 23 June 2023, PREPRINT (Version 1) available at [Research Square](https://doi.org/10.21203/rs.3.rs-3092538/v1)
 
