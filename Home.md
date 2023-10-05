@@ -10,6 +10,8 @@ In the following links you find the illustration of each phase, together with a 
  - Phase 5
  - Phase 6
 
+ A complete description of the method (including examples) is available as a preprint: César Bernabé, Tiago Prince Sales, Erik Schultes et al. A goal-oriented method for FAIRification planning, 23 June 2023, PREPRINT (Version 1) available at (Research Square)[https://doi.org/10.21203/rs.3.rs-3092538/v1]
+
 ### Document Template
 You can download the template in different formats. The Google Docs version is optimal for groups that wan to work on the document collaboratively.
 
