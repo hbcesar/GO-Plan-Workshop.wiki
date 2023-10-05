@@ -1,4 +1,4 @@
-<img alt="GO-Plan Phase 1 - FAIRification Preparation" src="https://surfdrive.surf.nl/files/index.php/s/AljdkTXag4BURXH/download" width="550">
+<img alt="GO-Plan Phase 1 - FAIRification Preparation" src="https://surfdrive.surf.nl/files/index.php/s/AljdkTXag4BURXH/download" max-width="550px">
 
 ## GO-Plan: Phase 1 - FAIRification Preparation
 

@@ -1,12 +1,11 @@
-# GO-Plan Demonstration Hands On
+# GO-Plan Demonstration and Hands On
 
 ### The method
 In the following links you find the illustration of each phase, together with a summarised description of the steps of each phase.
 
- - [Phase 1](Phase1)
+ - [Phase 1](Phase-1)
  - [Phases 2 and 3](Phases-2-and-3)
- - Phase 3
- - Phase 4
+ - [Phase 4](Phase4)
  - Phase 5
  - Phase 6
 
