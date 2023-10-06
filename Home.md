@@ -35,10 +35,10 @@ The datasets provided here are an excerpt of the original ones download from [Ka
  - [Dog Adoption in the US](https://surfdrive.surf.nl/files/index.php/s/TCvaehE2AD0Wb9t/download) (original: [link](https://www.kaggle.com/datasets/whenamancodes/dog-adoption))
 
 ### (Fictitious) Related Projects
-##### DL-DOG (Daphne Loves Dogs): South Korean Canine Adoption Network
+**DL-DOG (Daphne Loves Dogs): South Korean Canine Adoption Network**
 The DL-DOG initiative, based in South Korea, is a pioneering project aimed at publishing FAIR data in the realm of canine adoption. Through the establishment of a federated infrastructure, DL-DOG has implemented robust FAIR Data Points in regional shelters. Each shelter adheres to a common data model, bolstering interoperability across the network and allowing new data to be transmitted in real-time. Furthermore, DL-DOG has implemented their own system that allows defining globally unique persistent identifiers for each data entry. Their ID system, data vocabulary (implemented as an OWL thesaurus), and the FDP distribution with the D-DOG (no DCAT allowed!) metadata models are all available as open-source resources.
 
-##### Dog-WOOF! (Dog Welfare Optimization via FAIR): Revolutionizing Canine Welfare in the Netherlands
+**Dog-WOOF! (Dog Welfare Optimization via FAIR): Revolutionizing Canine Welfare in the Netherlands**
 Dog-WOOF!, a venture based in the Netherlands, has revolutionized the landscape of dog adoption through its FAIRification efforts. At its core lies a centralized server created to disseminate FAIR-compliant data to shelters and adoption centres. By annotating data with the NCIT-BERO ontology, Dog-WOOF! ensures a standardised and harmonised approach to data representation. The project employs the W3ID system for unique identifiers. To further amplify its impact, Dog-WOOF! has developed an open-source API, that populates data from an FDP to other platforms like petfinder.com and verhuisdieren.nl, amplifying the reach and impact of the canine welfare movement. Dog-WOOF! reuses the metadata model provided by D-DOG, but has developed its own data model because of the need to use NCIT-BERO.
 
 
