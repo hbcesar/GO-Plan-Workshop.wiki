@@ -16,7 +16,7 @@ You can download the template in different formats. The Google Docs version is o
 
  - [Microsoft Word (DOCX) version](https://surfdrive.surf.nl/files/index.php/s/5VmLSngHNHmO7BU/download)
  - [Opendocument Format (ODT) version](https://surfdrive.surf.nl/files/index.php/s/Cg1iLBBSupa25lP/download)
- - Google Drive version
+ - [Google Drive version](https://docs.google.com/document/d/1WHjsO34ZKVywIjWSkSJJ-ChjrK1iEeOO_egrMOnZCik/edit?usp=sharing)
 
 ### Ontologies and Data Repositories
  - NCIT - [Dog Breed](https://edu.nl/pnd6k)
