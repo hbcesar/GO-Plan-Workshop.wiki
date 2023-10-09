@@ -43,4 +43,4 @@ Dog-WOOF!, a venture based in the Netherlands, has revolutionized the landscape 
 
 
 ### Questionnaire
-The questionnaire for sharing feedback should be responded as soon as possible after the hands on. You find an online version of the questionnaire here. No personal data is collected.
+The questionnaire for sharing feedback should be responded as soon as possible after the hands on demonstration. [You find an online version of the questionnaire here](https://forms.gle/RGyWnJEZTLDMverC6). No personal data is collected.
