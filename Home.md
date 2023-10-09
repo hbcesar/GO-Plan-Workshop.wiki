@@ -9,18 +9,18 @@ In the following links you find the illustration of each phase, together with a 
  - [Phases 5 and 6](Phase-5-and-6)
  - [List of artefacts and their respective phases](List-of-artefacts)
 
- The text on the pages above has been extracted from a complete description of the method (including examples), which is available as a preprint: César Bernabé, Tiago Prince Sales, Erik Schultes et al. A goal-oriented method for FAIRification planning, 23 June 2023, PREPRINT (Version 1) available at [Research Square](https://doi.org/10.21203/rs.3.rs-3092538/v1)
+ The text on the pages above has been extracted from a complete description of the method (including examples), which is available as a preprint: César Bernabé, Tiago Prince Sales, Erik Schultes et al. A goal-oriented method for FAIRification planning, 23 June 2023, PREPRINT (Version 1) available at [Research Square](https://doi.org/10.21203/rs.3.rs-3092538/v1){:target="_blank"}
 
 ### Document Template
 You can download the template in different formats. The Google Docs version is optimal for groups that wan to work on the document collaboratively.
 
- - [Microsoft Word (DOCX) version](https://surfdrive.surf.nl/files/index.php/s/5VmLSngHNHmO7BU/download)
- - [Opendocument Format (ODT) version](https://surfdrive.surf.nl/files/index.php/s/Cg1iLBBSupa25lP/download)
- - [Google Drive version](https://docs.google.com/document/d/1WHjsO34ZKVywIjWSkSJJ-ChjrK1iEeOO_egrMOnZCik/edit?usp=sharing)
+ - [Microsoft Word (DOCX) version](https://surfdrive.surf.nl/files/index.php/s/5VmLSngHNHmO7BU/download){:target="_blank"}
+ - [Opendocument Format (ODT) version](https://surfdrive.surf.nl/files/index.php/s/Cg1iLBBSupa25lP/download){:target="_blank"}
+ - [Google Drive version](https://docs.google.com/document/d/1WHjsO34ZKVywIjWSkSJJ-ChjrK1iEeOO_egrMOnZCik/edit?usp=sharing){:target="_blank"}
 
 ### Ontologies and Data Repositories
- - NCIT - [Dog Breed](https://edu.nl/pnd6k)
- - [Petfinder.com](https://edu.nl/g9jnh)
+ - NCIT - [Dog Breed](https://edu.nl/pnd6k){:target="_blank"}
+ - [Petfinder.com](https://edu.nl/g9jnh){:target="_blank"}
 
 ### Scenario Description
 K-WOEF-ROLIS (short: K-Woef), an animal welfare organisation, is interested in increasing dog adoption in US states with low adoption rates. They want to understand which dog characteristics (e.g., breed, size, sex) have higher adoption rates than others, what the differences in dog adoption rates are across the US, and what factors contribute to these differences. The organisation collects data from local shelters and rescue groups. They also make the curated data available to regional government agencies, which use the data for zoonosis control, and back to local shelters, which use the data to match dogs from the network to potential adopters in different regions.
@@ -29,10 +29,10 @@ K-WOEF-ROLIS (short: K-Woef), an animal welfare organisation, is interested in i
 
 
 ### Datasets
-The datasets provided here are an excerpt of the original ones download from [Kagle](kagle.com)
+The datasets provided here are an excerpt of the original ones download from [Kagle](kagle.com){:target="_blank"}
 
- - [Dog Breeds](https://surfdrive.surf.nl/files/index.php/s/rS56gMFA4jb5gwM/download) (original: [link](https://www.kaggle.com/datasets/marshuu/dog-breeds))
- - [Dog Adoption in the US](https://surfdrive.surf.nl/files/index.php/s/TCvaehE2AD0Wb9t/download) (original: [link](https://www.kaggle.com/datasets/whenamancodes/dog-adoption))
+ - [Dog Breeds](https://surfdrive.surf.nl/files/index.php/s/rS56gMFA4jb5gwM/download){:target="_blank"} (original: [link](https://www.kaggle.com/datasets/marshuu/dog-breeds){:target="_blank"})
+ - [Dog Adoption in the US](https://surfdrive.surf.nl/files/index.php/s/TCvaehE2AD0Wb9t/download){:target="_blank"} (original: [link](https://www.kaggle.com/datasets/whenamancodes/dog-adoption){:target="_blank"})
 
 ### (Fictitious) Related Projects
 **DL-DOG (Daphne Loves Dogs): South Korean Canine Adoption Network:** 
@@ -43,4 +43,4 @@ Dog-WOOF!, a venture based in the Netherlands, has revolutionized the landscape 
 
 
 ### Questionnaire
-The questionnaire for sharing feedback should be responded as soon as possible after the hands on demonstration. [You find an online version of the questionnaire here](https://forms.gle/RGyWnJEZTLDMverC6). No personal data is collected.
+The questionnaire for sharing feedback should be responded as soon as possible after the hands on demonstration. [You find an online version of the questionnaire here](https://forms.gle/RGyWnJEZTLDMverC6){:target="_blank"}. No personal data is collected.
