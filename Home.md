@@ -47,4 +47,4 @@ The questionnaire for sharing feedback should be responded as soon as possible a
 
 
 ### Slides
-The slides used during the tutorial can be downloaded [here]().
+The slides used during the tutorial can be downloaded [here](https://surfdrive.surf.nl/files/index.php/s/nCH7FAy5qs8Clql).
