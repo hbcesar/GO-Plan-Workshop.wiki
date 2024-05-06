@@ -42,9 +42,5 @@ The DL-DOG initiative, based in South Korea, is a pioneering project aimed at pu
 Dog-WOOF!, a venture based in the Netherlands, has revolutionized the landscape of dog adoption through its FAIRification efforts. At its core lies a centralized server created to disseminate FAIR-compliant data to shelters and adoption centres. By annotating data with the NCIT-BERO ontology, Dog-WOOF! ensures a standardised and harmonised approach to data representation. The project employs the W3ID system for unique identifiers. To further amplify its impact, Dog-WOOF! has developed an open-source API, that populates data from an FDP to other platforms like petfinder.com and verhuisdieren.nl, amplifying the reach and impact of the canine welfare movement. Dog-WOOF! reuses the metadata model provided by D-DOG, but has developed its own data model because of the need to use NCIT-BERO.
 
 
-### Questionnaire
-The questionnaire for sharing feedback should be responded as soon as possible after the hands on demonstration. [You find an online version of the questionnaire here](https://forms.gle/GLkWXbtbKo6zoKTF7). No personal data is collected.
-
-
 ### Slides
 The slides used during the tutorial can be downloaded [here](https://surfdrive.surf.nl/files/index.php/s/nCH7FAy5qs8Clql).
